@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://www.readymadewp.com/"><img src="hero.png" alt="ReadymadeWP: WordPress plugins that do one job, beautifully. BuildWire, SmartUsername, Compatwise, Bot Manners, Reveal, Tidy Thumbs and Linkcare." width="100%"></a>
+<a href="https://www.readymadewp.com/"><img src="hero.png" alt="ReadyMadeWP: WordPress plugins that do one job, beautifully. BuildWire, SmartUsername, Compatwise, Bot Manners, Reveal, Tidy Thumbs and Linkcare." width="100%"></a>
 
 <p>
 <a href="https://www.readymadewp.com/"><img src="https://img.shields.io/badge/readymadewp.com-visit-1e1b24?style=flat-square" alt="Website"></a>
@@ -15,7 +15,7 @@
 
 ## Small plugins. One job each. Done properly.
 
-Every ReadymadeWP plugin solves one real WordPress problem, works out of the box, and stays quiet: no upsell banners, no setup wizards that never end, no data sent anywhere you did not agree to.
+Every ReadyMadeWP plugin solves one real WordPress problem, works out of the box, and stays quiet: no upsell banners, no setup wizards that never end, no data sent anywhere you did not agree to.
 
 ## The plugins
 
@@ -106,7 +106,7 @@ Every ReadymadeWP plugin solves one real WordPress problem, works out of the box
 </tr>
 </table>
 
-## Also from ReadymadeWP
+## Also from ReadyMadeWP
 
 - **Templates:** ready-made, cleaned landing page templates for Elementor at [readymadewp.com](https://www.readymadewp.com/).
 - **Help with your site:** care plans, speed fixes and malware cleanup by [Digital Pritam](https://www.digitalpritam.in/).
